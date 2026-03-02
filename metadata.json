@@ -1,0 +1,5 @@
+{
+  "name": "Whack-a-Mole Adventure",
+  "description": "A fun and fast-paced Whack-a-Mole game with animations and score tracking.",
+  "requestFramePermissions": []
+}
